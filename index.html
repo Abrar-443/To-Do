@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Creative To-Do List</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url("https://picsum.photos/1600/900") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      padding: 30px;
+      width: 350px;
+      color: #000000;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    .input-area {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .input-area input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .input-area button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .input-area button:hover {
+      background: #45a049;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .task {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+    }
+
+
+    input[type="checkbox"] {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #fff;
+      border-radius: 5px;
+      cursor: pointer;
+      position: relative;
+      transition: 0.3s;
+    }
+
+    input[type="checkbox"]:checked {
+      background: #4CAF50;
+      border-color: #4CAF50;
+    }
+
+    input[type="checkbox"]:checked::after {
+      content: "✔";
+      color: white;
+      font-size: 16px;
+      position: absolute;
+      top: -2px;
+      left: 2px;
+    }
+
+   
+    input[type="checkbox"]:checked + span {
+      text-decoration: line-through;
+      opacity: 0.6;
+      transition: 0.3s;
+    }
+
+    .delete-btn {
+      background: #e74c3c;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      padding: 5px 8px;
+      cursor: pointer;
+    }
+
+    .delete-btn:hover {
+      background: #c0392b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🌟 My To-Do List</h2>
+
+  
+    <div class="input-area">
+      <input id="taskInput" type="text" placeholder="Enter a task...">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    
+    <ul id="taskList"></ul>
+  </div>
+ <script src="app.js"></script>
+ 
+</body>
+</html>
